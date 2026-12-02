@@ -1,8 +1,8 @@
-# Privacy Policy — Claude Studio
+# Privacy Policy — C Studio
 
 **Last updated:** 2026-06-23
 
-Claude Studio is an independent, unofficial browser extension that restyles the
+C Studio is an independent, unofficial browser extension that restyles the
 Claude web app (claude.ai / claude.com): right-to-left layout, multilingual
 fonts, typography, and theme/accent customization. It is **not affiliated with,
 endorsed by, or sponsored by Anthropic**. “Claude” is a trademark of Anthropic.

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_appName__",
   "short_name": "C Studio",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "__MSG_appDesc__",
   "default_locale": "en",
   "icons": {

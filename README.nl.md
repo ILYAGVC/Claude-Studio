@@ -1,4 +1,4 @@
-# Claude Studio — RTL, meertalige lettertypen en thema's voor Claude
+# C Studio — RTL, meertalige lettertypen en thema's voor Claude
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · **Nederlands** · [Polski](README.pl.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Ελληνικά](README.el.md) · [বাংলা](README.bn.md) · [پښتو](README.ps.md)
 
@@ -97,4 +97,4 @@ Zie [PRIVACY.md](PRIVACY.md) voor meer informatie.
 
 [MIT](LICENSE) © [ILYAGVC](https://github.com/ILYAGVC)
 
-Gemaakt met ❤️ door **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/Claude-Studio](https://github.com/ILYAGVC/Claude-Studio)
+Gemaakt met ❤️ door **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/C-Studio](https://github.com/ILYAGVC/C-Studio)

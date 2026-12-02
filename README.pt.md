@@ -1,4 +1,4 @@
-# Claude Studio — RTL, Fontes Multilíngues e Temas para o Claude
+# C Studio — RTL, Fontes Multilíngues e Temas para o Claude
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Ελληνικά](README.el.md) · [বাংলা](README.bn.md) · [پښتو](README.ps.md)
 
@@ -92,4 +92,4 @@ seleciona uma fonte descarregável. Consulte [PRIVACY.md](PRIVACY.md) para detal
 
 [MIT](LICENSE) © [ILYAGVC](https://github.com/ILYAGVC)
 
-Feito com ❤️ por **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/Claude-Studio](https://github.com/ILYAGVC/Claude-Studio)
+Feito com ❤️ por **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/C-Studio](https://github.com/ILYAGVC/C-Studio)

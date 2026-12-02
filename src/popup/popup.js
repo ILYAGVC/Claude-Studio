@@ -1141,7 +1141,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "claude-studio-settings.json";
+    a.download = "c-studio-settings.json";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }

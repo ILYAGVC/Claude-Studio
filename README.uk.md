@@ -1,4 +1,4 @@
-# Claude Studio — RTL, багатомовні шрифти та теми для Claude
+# C Studio — RTL, багатомовні шрифти та теми для Claude
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · **Українська** · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Ελληνικά](README.el.md) · [বাংলা](README.bn.md) · [پښتو](README.ps.md)
 
@@ -92,4 +92,4 @@
 
 [MIT](LICENSE) © [ILYAGVC](https://github.com/ILYAGVC)
 
-Зроблено з ❤️ від **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/Claude-Studio](https://github.com/ILYAGVC/Claude-Studio)
+Зроблено з ❤️ від **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/C-Studio](https://github.com/ILYAGVC/C-Studio)

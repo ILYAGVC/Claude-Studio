@@ -1,4 +1,4 @@
-# Claude Studio — Claude کے لیے RTL، کثیر اللسانی فونٹس اور تھیمز
+# C Studio — Claude کے لیے RTL، کثیر اللسانی فونٹس اور تھیمز
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [עברית](README.he.md) · **اردو** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [中文](README.zh.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Ελληνικά](README.el.md) · [বাংলা](README.bn.md) · [پښتو](README.ps.md)
 
@@ -95,6 +95,6 @@
 
 [MIT](LICENSE) © [ILYAGVC](https://github.com/ILYAGVC)
 
-❤️ کے ساتھ **[ILYAGVC](https://github.com/ILYAGVC)** نے بنایا — [github.com/ILYAGVC/Claude-Studio](https://github.com/ILYAGVC/Claude-Studio)
+❤️ کے ساتھ **[ILYAGVC](https://github.com/ILYAGVC)** نے بنایا — [github.com/ILYAGVC/C-Studio](https://github.com/ILYAGVC/C-Studio)
 
 </div>

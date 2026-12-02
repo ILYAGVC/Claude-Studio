@@ -1,5 +1,5 @@
 /* ===================================================================
- *  Claude Studio — settings panel theme bootstrap
+ *  C Studio — settings panel theme bootstrap
  *  Applies the last-used theme + accent synchronously before first paint
  *  to avoid a default-theme flash while the async chrome.storage read is
  *  in flight; popup.js keeps these localStorage mirrors current. Must stay

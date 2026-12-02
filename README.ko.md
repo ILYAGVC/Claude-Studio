@@ -1,4 +1,4 @@
-# Claude Studio — Claude를 위한 RTL, 다국어 폰트 및 테마
+# C Studio — Claude를 위한 RTL, 다국어 폰트 및 테마
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [中文](README.zh.md) · **한국어** · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Ελληνικά](README.el.md) · [বাংলা](README.bn.md) · [پښتو](README.ps.md)
 
@@ -73,4 +73,4 @@
 
 [MIT](LICENSE) © [ILYAGVC](https://github.com/ILYAGVC)
 
-Made with ❤️ by **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/Claude-Studio](https://github.com/ILYAGVC/Claude-Studio)
+Made with ❤️ by **[ILYAGVC](https://github.com/ILYAGVC)** — [github.com/ILYAGVC/C-Studio](https://github.com/ILYAGVC/C-Studio)
