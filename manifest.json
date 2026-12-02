@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "__MSG_appName__",
-  "short_name": "Claude Studio",
-  "version": "1.0.7",
+  "short_name": "C Studio",
+  "version": "1.0.8",
   "description": "__MSG_appDesc__",
   "default_locale": "en",
   "icons": {
@@ -13,7 +13,7 @@
   },
   "action": {
     "default_popup": "src/popup/popup.html",
-    "default_title": "Claude Studio",
+    "default_title": "C Studio",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
